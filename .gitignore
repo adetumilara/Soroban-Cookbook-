@@ -10,7 +10,6 @@ Cargo.lock
 *.optimized.wasm
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -18,8 +17,6 @@ Cargo.lock
 .DS_Store
 
 # Environment
-.env
-.env.local
 
 # Testing
 coverage/
@@ -58,3 +55,5 @@ issue.md
 issue.md
 .agent/
 .agents/
+config.bat
+node_modules
